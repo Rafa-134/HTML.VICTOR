@@ -1,0 +1,96 @@
+/* Reset básico */
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #0d6efd;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ID */
+#titulo {
+    font-size: 32px;
+}
+
+/* Nav */
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Conteúdo */
+.conteudo {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Imagens */
+img {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 10px;
+}
+
+th {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* nth-child */
+tbody tr:nth-child(even) {
+    background-color: #ddd;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, select, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+/* Botão */
+button {
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+/* Hover */
+button:hover {
+    background-color: #084298;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #222;
+    color: white;
+    margin-top: 20px;
+}
